@@ -1,0 +1,25 @@
+# Beyondworld · VERSUS
+
+> Beyondworld Co., Ltd. is a South Korean B2B medical-aesthetics export company (Yongin, Gyeonggi-do) that supplies dermal fillers, skin boosters and clinic products to distributors and licensed professionals. VERSUS is its line of cross-linked hyaluronic acid (HA) body fillers, a PLLA collagen biostimulator and a skin booster, supplied under ISO 13485 certification. Contact: info@beyondworld.co.kr.
+
+Key facts:
+- VERSUS HA comes in 50 mL, 60 mL and 100 mL vials and in 50 mL and 10 mL pre-filled syringes. The 50 mL pre-filled syringe is available at HA 20 mg or 24 mg.
+- VERSUS PLLA 250 mg is a poly-L-lactic acid collagen biostimulator, 250 mg per vial.
+- VERSUS Skin Booster comes in a 4 mL presentation.
+- MOQ: 100 units per product for VERSUS HA and PLLA; 1,000 units for VERSUS Skin Booster 4 mL and EXOGEN Exosome; 200 units for SM Lido Cream 10.56%; BELLUS Thread Lifting on request.
+- Certification: ISO 13485. No other regulatory approval is claimed; registration requirements are confirmed per country with each partner.
+- Sold to distributors, clinics and licensed medical-aesthetic professionals only. OEM / ODM and bulk HA (4 L units) inquiries accepted.
+- Prices, incoterms, payment, lead time and shipping are confirmed in writing by Beyondworld.
+
+## Product pages
+- [VERSUS product catalog](https://bwlanding.vercel.app/versus/): all 10 catalog products with format, MOQ and buyer FAQ (English; Spanish and Portuguese via the page's language switch).
+- [VERSUS 50](https://bwlanding.vercel.app/versus50/): the 50 mL cross-linked HA body filler in a pre-filled syringe.
+- [Beyondworld HA filler portfolio](https://bwlanding.vercel.app/ha/): VERSUS, GROA, JUVELIFE, LEVERMAX and LifDerma HA filler brands.
+
+## Company
+- [Beyondworld clinic partner programme](https://bwlanding.vercel.app/): company overview for clinics and partners.
+- [Beyondworld official website](https://www.beyondworld.co.kr): company site.
+
+## Contact
+- Email: info@beyondworld.co.kr
+- Phone: +82 70 8838 0702
